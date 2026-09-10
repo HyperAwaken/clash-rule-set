@@ -1,0 +1,38 @@
+{
+    "version": 2,
+    "rules": [
+        {
+            "domain": [
+                "clientconfig.akamai.steamstatic.com",
+                "lv.queniujq.cn",
+                "xz.pphimalayanrt.com",
+                "steampipe.akamaized.net",
+                "steampipe-partner.akamaized.net",
+                "steampipe-kr.akamaized.net",
+                "steamcdn-a.akamaihd.net",
+                "a4e8s8k3.map2.ssl.hwcdn.net",
+                "f3b7q2p3.ssl.hwcdn.net"
+            ],
+            "domain_suffix": [
+                "steamconnecttest.com",
+                "steamcontent.com",
+                "steamserver.net",
+                "steamusercontent.com",
+                "csgo.com.cn",
+                "csgo.wmsj.cn",
+                "dota2.com.cn",
+                "dota2.wmsj.cn",
+                "wmsjsteam.com",
+                "client-update.queniuqe.com",
+                "dl.steam.clngaa.com",
+                "st.dl.bscstorage.net",
+                "st.dl.eccdnx.com",
+                "st.dl.pinyuncloud.com",
+                "steampowered.com.8686c.com",
+                "steamstatic.com.8686c.com",
+                "steamchina.com",
+                "qtlglb.com"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "version": 2,
+    "rules": [
+        {
+            "domain_suffix": [
+                "bitapi.vip",
+                "bwb.online",
+                "bvgtm.com",
+                "chainnear.com",
+                "noxiaohao.com",
+                "ljhsnzpc.com",
+                "lymryy.com",
+                "walletconnect.org",
+                "appsflyersdk.com"
+            ],
+            "domain_keyword": [
+                "bitkeep",
+                "wwmxd",
+                "jjdsn"
+            ],
+            "ip_cidr": [
+                "8.223.13.254/32",
+                "8.223.13.45/32",
+                "8.223.3.232/32",
+                "8.212.117.80/32"
+            ]
+        }
+    ]
+}
